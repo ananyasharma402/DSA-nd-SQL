@@ -14,7 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/ananyasharma402/DSA/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/ananyasharma402/DSA/tree/master/0041-first-missing-positive) |
 ## Two Pointers
-|  |
+|  
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ananyasharma402/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0031-next-permutation](https://github.com/ananyasharma402/DSA/tree/master/0031-next-permutation) |
